@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Clientes</title>
+  <link rel="stylesheet" href="style.css">   
+</head>
+<body>
+    <h1>Cadastro de Clientes</h1>
+    <form id="clienteForm">
+        <input type="text" id="nome" name="nome" placeholder="Nome" required>
+        <input type="email" id="email" name="email" placeholder="E-mail" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <table id="tabelaClientes">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Clientes serão inseridos aqui -->
+        </tbody>
+    </table>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

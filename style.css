@@ -1,0 +1,83 @@
+/* Reset básico para margens e paddings */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+  }
+
+  h1, h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+  }
+
+  /* Estilo para o formulário */
+  #clienteForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+
+  #clienteForm input {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    flex: 1 1 200px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  #clienteForm input:focus {
+    border-color: #2980b9;
+    box-shadow: 0 0 8px rgba(41, 128, 185, 0.2);
+    outline: none;
+  }
+
+  #clienteForm button {
+    padding: 10px 20px;
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  #clienteForm button:hover {
+    background-color: #3498db;
+  }
+
+  /* Estilo para a tabela */
+  #tabelaClientes {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  #tabelaClientes th, #tabelaClientes td {
+    padding: 12px 15px;
+    text-align: left;
+  }
+
+  #tabelaClientes th {
+    background-color: #34495e;
+    color: #fff;
+    font-weight: normal;
+  }
+
+  #tabelaClientes tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+
+  /* Estilo para ações (botões, ícones, etc.) */
+  /* Você pode adicionar botões de editar/excluir aqui com estilos específicos */
